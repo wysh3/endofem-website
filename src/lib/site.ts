@@ -5,7 +5,7 @@ export const SITE_NAME = "EndoFem";
 export const SITE_TAGLINE = "A menstrual dry-matrix strip for physician-directed endometriosis triage.";
 
 export const SITE_DESCRIPTION =
-  "Standardized 5-biomarker menstrual fluid assay on a 4-layer ambient dry-matrix strip—designed for gynecologists and NABL-accredited laboratories in India.";
+  "Standardized 5-biomarker menstrual fluid assay on a 4-layer ambient dry-matrix strip, designed for gynecologists and NABL-accredited laboratories in India.";
 
 export const CONTACT_EMAIL = "hello@endofem.in";
 

@@ -19,14 +19,14 @@ const sciencePillars = [
     id: "menstrual-vs-saliva",
     name: "Why Menstrual Fluid Beats Saliva",
     definition: "Direct uterine effluent vs. oral/systemic surrogates.",
-    body: "Menstrual effluent carries shed EPCAM+ endometrial epithelial and stromal cells directly from the uterine lining. Saliva contains cell-free salivary microRNAs and zero endometrial cells—so it cannot assay Aromatase transcripts or PR-B and HOXA10 promoter methylation, and leading salivary tests require expensive 109-miRNA NGS pipelines.",
+    body: "Menstrual effluent carries shed EPCAM+ endometrial epithelial and stromal cells directly from the uterine lining. Saliva contains cell-free salivary microRNAs and zero endometrial cells, so it cannot assay Aromatase transcripts or PR-B and HOXA10 promoter methylation, and leading salivary tests require expensive 109-miRNA NGS pipelines.",
     examples: ["EPCAM+ Uterine Cells", "Standard RT-qPCR & qMSP", "Cycle-by-Cycle Repeatable", "No 109-miRNA NGS Cost"],
   },
   {
     id: "epigenetics-ivf",
     name: "Methylation, IVF & Missed Periods",
     definition: "Bisulfite qMSP β-values, local biochemistry, and clinical boundaries.",
-    body: "Sodium bisulfite conversion and qMSP quantify promoter methylation (β 0.00–1.00) at PR-B (progesterone resistance) and HOXA10 (endometrial receptivity) alongside local E2/P4 steroid enzymes and inflammatory/ECM transcripts. Subject to prospective validation, this supports pre-IVF assessment—while missed-period (amenorrhea) intervals first rule out pregnancy and endocrine causes before any sampling.",
+    body: "Sodium bisulfite conversion and qMSP quantify promoter methylation (β 0.00–1.00) at PR-B (progesterone resistance) and HOXA10 (endometrial receptivity) alongside local E2/P4 steroid enzymes and inflammatory/ECM transcripts. Subject to prospective validation, this supports pre-IVF assessment, while missed-period (amenorrhea) intervals first rule out pregnancy and endocrine causes before any sampling.",
     examples: ["PR-B β-Value", "HOXA10 Receptivity", "E2 / P4 & Cytokines", "Amenorrhea Safeguard"],
   },
 ];

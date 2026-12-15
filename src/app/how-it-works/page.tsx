@@ -34,8 +34,8 @@ const layers = [
 ];
 
 const markers = [
-  ["EPCAM Gate", "Raw Ct ≤ 32.0 cycles — confirms shed endometrial epithelial cells vs. dilute peripheral blood (else Retest)."],
-  ["IPC Gate", "ΔCt ≤ 0.5 cycles — verifies extraction efficiency and zero pad-polymer inhibition (else Retest)."],
+  ["EPCAM Gate", "Raw Ct ≤ 32.0 cycles: confirms shed endometrial epithelial cells vs. dilute peripheral blood (else Retest)."],
+  ["IPC Gate", "ΔCt ≤ 0.5 cycles: verifies extraction efficiency and zero pad-polymer inhibition (else Retest)."],
   ["Aromatase (CYP19A1)", "RT-qPCR fold-change (2−ΔΔCt): 0.50–1.63 ref; > 1.63 elevated local estrogen synthesis."],
   ["TIMP2 & AKR1C2", "RT-qPCR fold-change (2−ΔΔCt): TIMP2 < 0.75 suppressed remodeling; AKR1C2 > 1.40 elevated progesterone catabolism."],
   ["PR-B & HOXA10", "Bisulfite qMSP methylation β-value (0.00–1.00): PR-B > 0.65 resistance; HOXA10 > 0.20 impaired receptivity."],

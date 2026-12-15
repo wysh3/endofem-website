@@ -49,7 +49,7 @@ export function HeroCopy() {
   return (
     <div className="hero-copy" ref={root}>
       <h1>Menstrual blood,<br /><em>not guesswork.</em></h1>
-      <p>A 4-layer ambient dry-matrix pad strip paired with a standardized 5-biomarker RT-qPCR &amp; methylation panel—built for gynecologists and NABL-accredited labs.</p>
+      <p>A 4-layer ambient dry-matrix pad strip paired with a standardized 5-biomarker RT-qPCR &amp; methylation panel, built for gynecologists and NABL-accredited labs.</p>
       <PilotCapture />
     </div>
   );

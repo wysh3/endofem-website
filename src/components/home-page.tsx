@@ -7,7 +7,7 @@ const pillars = [
   {
     name: "4-Layer Dry-Matrix Strip",
     description:
-      "Placed on any sanitary pad on Day 1–2. Hypoallergenic filtration, ambient nuclease stabilization (up to 37°C), polymer inhibitor barrier, and sealed moisture-barrier return—no cold chain or vaginal insertion.",
+      "Placed on any sanitary pad on Day 1–2. Hypoallergenic filtration, ambient nuclease stabilization (up to 37°C), polymer inhibitor barrier, and sealed moisture-barrier return, with no cold chain or vaginal insertion.",
     href: "/how-it-works",
     symbol: "buddy",
   },
@@ -27,7 +27,7 @@ const loop = [
   },
   {
     name: "Ambient Return",
-    description: "Seal in the desiccant foil pouch and ship via standard courier—protected from commercial pad SAP and humidity.",
+    description: "Seal in the desiccant foil pouch and ship via standard courier, protected from commercial pad SAP and humidity.",
   },
   {
     name: "Quality-Gated PCR",
@@ -35,7 +35,7 @@ const loop = [
   },
   {
     name: "Physician Decision",
-    description: "Longitudinal T0 → T1 → T2 trend graphs with ±MDC bands support—never replace—the gynecologist’s clinical judgment.",
+    description: "Longitudinal T0 → T1 → T2 trend graphs with ±MDC bands support, never replace, the gynecologist’s clinical judgment.",
   },
 ];
 
